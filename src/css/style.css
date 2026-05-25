@@ -1,0 +1,257 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #050816;
+  color: white;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+nav {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  padding: 25px 80px;
+
+  background: #050816;
+
+  position: fixed;
+
+  width: 100%;
+
+  top: 0;
+
+  z-index: 1000;
+
+}
+
+nav ul {
+
+  display: flex;
+
+  gap: 30px;
+
+  list-style: none;
+
+}
+
+nav a {
+
+  color: white;
+
+  text-decoration: none;
+
+  transition: 0.3s;
+
+}
+
+nav a:hover {
+
+  color: cyan;
+
+}
+
+.hero {
+}
+
+.hero-text {
+
+  max-width: 600px;
+
+}
+
+.hero-text h1 {
+
+  font-size: 80px;
+
+  line-height: 1.1;
+
+  margin-bottom: 20px;
+
+}
+
+.hero-text span {
+
+  color: cyan;
+
+}
+
+.hero-text p {
+
+  color: #b3b3b3;
+
+  line-height: 1.8;
+
+  margin-bottom: 30px;
+
+  font-size: 18px;
+
+}
+
+.buttons {
+
+  display: flex;
+
+  gap: 20px;
+
+}
+
+button {
+
+  padding: 15px 32px;
+
+  border: none;
+
+  cursor: pointer;
+
+  font-size: 16px;
+
+  transition: 0.3s;
+
+}
+
+.primary {
+
+  background: cyan;
+
+  color: black;
+
+}
+
+.secondary {
+
+  background: transparent;
+
+  border: 1px solid white;
+
+  color: white;
+
+}
+
+button:hover {
+
+  transform: translateY(-5px);
+
+}
+
+.circle {
+
+  width: 320px;
+
+  height: 320px;
+
+  border-radius: 50%;
+
+  background: linear-gradient(to bottom, cyan, blue);
+
+  box-shadow: 0 0 80px rgba(0,255,255,0.4);
+
+}
+
+.about,
+.services,
+.audience,
+.contact {
+
+  padding: 120px 80px;
+
+}
+
+.about h2,
+.services h2,
+.audience h2,
+.contact h2 {
+
+  font-size: 56px;
+
+  margin-bottom: 30px;
+
+}
+
+.about p,
+.contact p {
+
+  max-width: 700px;
+
+  line-height: 1.8;
+
+  color: #b3b3b3;
+
+}
+
+
+
+.service-grid,
+.audience-grid {
+
+  display: flex;
+
+  gap: 30px;
+
+}
+
+.service-card,
+.audience-card {
+
+  background: #11182d;
+
+  padding: 40px;
+
+  border-radius: 12px;
+
+  transition: 0.3s;
+
+}
+
+.service-card:hover,
+.audience-card:hover {
+
+  transform: translateY(-10px);
+
+  background: #16213d;
+
+}
+
+.service-card h3,
+.audience-card h3 {
+
+  color: cyan;
+
+  margin-bottom: 20px;
+
+}
+
+footer {
+
+  text-align: center;
+
+  padding: 40px;
+
+  background: black;
+
+}
+
+footer h3 {
+
+  color: cyan;
+
+  margin-bottom: 10px;
+
+}
+
+
+
+
+
